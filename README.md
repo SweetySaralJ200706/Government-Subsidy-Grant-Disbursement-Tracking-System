@@ -445,6 +445,3 @@ Apply [V17](src/main/resources/db/migration/V17__phase11_operations.sql) after V
 `/actuator/health/liveness` checks application liveness and `/actuator/health/readiness` includes database connectivity. Health details for the database-backed inbox, payment jobs, document storage metadata and most recent local scheduler runs are available to administrators and auditors through `/actuator/health/operations`. The health endpoint reports whether external storage is configured. Scheduler health reports the current instance's last run. The payment check covers persisted job data.
 
 Run the operational workflow with `mvn -Dtest=BeneficiaryPortalIntegrationTest test`. After building the frontend and setting `CHROME_BINARY` and `PLAYWRIGHT_MODULE`, run the browser checks with `mvn -Dsgdts.beneficiary.browser=true -Dsgdts.browser=true verify`.
-#   G o v e r n m e n t - S u b s i d y - G r a n t - D i s b u r s e m e n t - T r a c k i n g - S y s t e m  
- #   G o v e r n m e n t - S u b s i d y - G r a n t - D i s b u r s e m e n t - T r a c k i n g - S y s t e m  
- 
